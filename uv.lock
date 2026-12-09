@@ -2299,7 +2299,7 @@ wheels = [
 ]
 
 [[package]]
-name = "spatial-grounding-inference"
+name = "visual-inference-systems"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
