@@ -8,7 +8,6 @@
 | **[Quick start](#quick-start)** | [Key results](#key-results) | [Experiments](#experiments) | [Repository layout](#repository-layout) | [Roadmap](#roadmap) |
 | --- | --- | --- | --- | --- |
 
-# Visual Inference Systems
 
 A benchmark for multimodal inference on Apple Silicon. Given an image and a text instruction, it measures whether Molmo3 points at the requested object, how long inference takes, and how much memory it uses.
 
