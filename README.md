@@ -1,4 +1,11 @@
-| [Quick start](#quick-start) | [Key results](#key-results) | [Experiments](#experiments) | [Repository layout](#repository-layout) | [Roadmap](#roadmap) |
+![Visual Inference Systems banner](docs/assets/readme-banner.png)
+
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-087E84)](pyproject.toml)
+[![Apple Silicon](https://img.shields.io/badge/Platform-Apple%20Silicon-087E84)](#quick-start)
+[![MLX-VLM 0.8.4](https://img.shields.io/badge/Runtime-MLX--VLM%200.8.4-087E84)](#benchmark-results)
+[![Benchmark results](https://img.shields.io/badge/Benchmarks-EXP--001%20%7C%20EXP--002-087E84)](#experiments)
+
+| **[Quick start](#quick-start)** | [Key results](#key-results) | [Experiments](#experiments) | [Repository layout](#repository-layout) | [Roadmap](#roadmap) |
 | --- | --- | --- | --- | --- |
 
 # Visual Inference Systems
