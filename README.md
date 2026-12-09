@@ -1,4 +1,4 @@
-![Visual Inference Systems banner](docs/assets/readme-banner.png)
+![Visual Inference Systems banner](docs/assets/readme-banner-orange.png)
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-9D3A17)](pyproject.toml)
 [![Apple Silicon](https://img.shields.io/badge/Platform-Apple%20Silicon-9D3A17)](#quick-start)
