@@ -70,6 +70,7 @@ Spatial grounding links a text instruction to a location in an image. In the bas
 | --- | --- | --- | --- |
 | EXP-001 · Spatial Grounding Baseline | Does the model return a decodable point inside the target mask? | Complete on the synthetic scene | [Annotated result](outputs/scene.annotated.png) |
 | EXP-002 · Runtime Stability | How do latency, memory, and the predicted point vary across repeated calls on identical input? | Complete on the synthetic scene | [Read the results](docs/exp-002/README.md#results) |
+| EXP-003 · Scene Complexity | How do added distractors affect point accuracy and inference cost? | Complete on synthetic scenes | [Read the results](docs/exp-003/README.md#results) |
 
 ## Benchmark results
 

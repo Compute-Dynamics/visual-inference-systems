@@ -1,0 +1,1189 @@
+{
+  "protocol": {
+    "question": "How does added visual clutter affect localization and inference cost for this Molmo3 checkpoint?",
+    "scene_levels": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "families": 30,
+    "scene_seed": 3703,
+    "pilot_scene_seed": 3704,
+    "order_seed": 1703,
+    "bootstrap_seed": 9703,
+    "bootstrap_resamples": 10000,
+    "prompt": "Locate the red cube.",
+    "image_size_px": [
+      512,
+      512
+    ],
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "hypotheses": [
+      "Clutter may lower mask hit rate, increase distractor hits, or increase distance to the target mask.",
+      "At fixed actual visual and generated token counts, clutter may leave inference cost broadly similar."
+    ],
+    "analysis": "Compare each level with its within-family one-object control. Use percentile 95% bootstrap intervals over families. Intervals spanning zero leave direction inconclusive. Practical equivalence requires user-specified thresholds.",
+    "stopping_rule": "One measured generation per scene, no replacement of failures. Proceed only after the pilot validates both projected target masks and actual model instrumentation.",
+    "warmup": 1,
+    "warmup_reason": "Reuse the EXP-002 warm-up count. The first pilot call was slower, but the two pilot calls also differ in scene complexity.",
+    "layout": "6 x 6 lattice, 0.69 spacing, fixed perspective camera, 0.38 cube side and light without shadows.",
+    "ttft": "Host time from entering mlx_vlm.generate to the first token yielded by stream_generate. Observer reads the prepared input IDs after generation."
+  },
+  "metadata": {
+    "model": "VisualInference/Molmo3-4B-MLX-4bit",
+    "model_revision": "9cb5e06ca7e0e2cf0fadf5d621142ccaffe6fab1",
+    "mlx_vlm_version": "0.8.4",
+    "mlx_version": "0.32.5",
+    "platform": "macOS-26.3-arm64-arm-64bit",
+    "pid": 67798,
+    "mujoco": "4.1.0",
+    "load_seconds": 2.5010326670017093,
+    "before": {
+      "uptime": "21:55  up 2 days,  3:45, 4 users, load averages: 3.42 3.80 3.44",
+      "swap": "total = 20480.00M  used = 19821.25M  free = 658.75M  (encrypted)",
+      "power": "Now drawing from 'Battery Power'"
+    },
+    "after": {
+      "uptime": "22:03  up 2 days,  3:53, 4 users, load averages: 4.73 3.99 3.59",
+      "swap": "total = 21504.00M  used = 20913.81M  free = 590.19M  (encrypted)",
+      "power": "Now drawing from 'Battery Power'"
+    },
+    "warmup": 1,
+    "planned": 180
+  },
+  "distinct_one_object_images": 19,
+  "levels": {
+    "1": {
+      "attempted": 30,
+      "outcomes": {
+        "target": 30
+      },
+      "rates": {
+        "target": 1.0,
+        "distractor": 0.0,
+        "background": 0.0,
+        "outside_image": 0.0,
+        "missing_point": 0.0,
+        "runtime_error": 0.0
+      },
+      "metrics": {
+        "distance_px": {
+          "n": 30,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "latency_ms": {
+          "n": 30,
+          "median": 2562.091458501527,
+          "p95": 2603.821624844568,
+          "min": 2494.905583000218,
+          "max": 2634.398207999766
+        },
+        "ttft_ms": {
+          "n": 30,
+          "median": 1994.6526040002936,
+          "p95": 2027.9604729497805,
+          "min": 1952.144666996901,
+          "max": 2034.719875002338
+        },
+        "mlx_peak_bytes": {
+          "n": 30,
+          "median": 5580390116.0,
+          "p95": 5580390116.0,
+          "min": 5546152208.0,
+          "max": 5580390116.0
+        },
+        "visual_tokens": {
+          "n": 30,
+          "median": 752.0,
+          "p95": 752.0,
+          "min": 752.0,
+          "max": 752.0
+        },
+        "image_patch_tokens": {
+          "n": 30,
+          "median": 725.0,
+          "p95": 725.0,
+          "min": 725.0,
+          "max": 725.0
+        },
+        "prompt_tokens": {
+          "n": 30,
+          "median": 766.0,
+          "p95": 766.0,
+          "min": 766.0,
+          "max": 766.0
+        },
+        "generation_tokens": {
+          "n": 30,
+          "median": 16.0,
+          "p95": 16.0,
+          "min": 16.0,
+          "max": 16.0
+        }
+      },
+      "paired_rate_deltas": {
+        "target": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "distractor": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "background": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "outside_image": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing_point": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_error": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "paired_metric_deltas": {
+        "distance_px": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "latency_ms": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ttft_ms": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "mlx_peak_bytes": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "visual_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "image_patch_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "generation_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "2": {
+      "attempted": 30,
+      "outcomes": {
+        "target": 30
+      },
+      "rates": {
+        "target": 1.0,
+        "distractor": 0.0,
+        "background": 0.0,
+        "outside_image": 0.0,
+        "missing_point": 0.0,
+        "runtime_error": 0.0
+      },
+      "metrics": {
+        "distance_px": {
+          "n": 30,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "latency_ms": {
+          "n": 30,
+          "median": 2547.00070850231,
+          "p95": 2611.075143599737,
+          "min": 2487.356332996569,
+          "max": 2719.8192910000216
+        },
+        "ttft_ms": {
+          "n": 30,
+          "median": 1987.2758330020588,
+          "p95": 2025.1953857488843,
+          "min": 1949.9746250003227,
+          "max": 2108.152417000383
+        },
+        "mlx_peak_bytes": {
+          "n": 30,
+          "median": 5580390116.0,
+          "p95": 5580390258.35,
+          "min": 5546152208.0,
+          "max": 5580390374.0
+        },
+        "visual_tokens": {
+          "n": 30,
+          "median": 752.0,
+          "p95": 752.0,
+          "min": 752.0,
+          "max": 752.0
+        },
+        "image_patch_tokens": {
+          "n": 30,
+          "median": 725.0,
+          "p95": 725.0,
+          "min": 725.0,
+          "max": 725.0
+        },
+        "prompt_tokens": {
+          "n": 30,
+          "median": 766.0,
+          "p95": 766.0,
+          "min": 766.0,
+          "max": 766.0
+        },
+        "generation_tokens": {
+          "n": 30,
+          "median": 16.0,
+          "p95": 16.0,
+          "min": 16.0,
+          "max": 16.0
+        }
+      },
+      "paired_rate_deltas": {
+        "target": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "distractor": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "background": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "outside_image": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing_point": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_error": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "paired_metric_deltas": {
+        "distance_px": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "latency_ms": {
+          "n_pairs": 30,
+          "estimate": -6.647937498200918,
+          "ci95": [
+            -37.228749995847465,
+            19.162166994647123
+          ]
+        },
+        "ttft_ms": {
+          "n_pairs": 30,
+          "estimate": -8.106000004772795,
+          "ci95": [
+            -24.355937501240987,
+            16.1701249962789
+          ]
+        },
+        "mlx_peak_bytes": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "visual_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "image_patch_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "generation_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "4": {
+      "attempted": 30,
+      "outcomes": {
+        "target": 30
+      },
+      "rates": {
+        "target": 1.0,
+        "distractor": 0.0,
+        "background": 0.0,
+        "outside_image": 0.0,
+        "missing_point": 0.0,
+        "runtime_error": 0.0
+      },
+      "metrics": {
+        "distance_px": {
+          "n": 30,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "latency_ms": {
+          "n": 30,
+          "median": 2521.015479003836,
+          "p95": 2600.672256249527,
+          "min": 2489.4497909990605,
+          "max": 2628.082999995968
+        },
+        "ttft_ms": {
+          "n": 30,
+          "median": 1974.034187500365,
+          "p95": 2015.3853975491074,
+          "min": 1949.8664999991888,
+          "max": 2080.535624998447
+        },
+        "mlx_peak_bytes": {
+          "n": 30,
+          "median": 5580390116.0,
+          "p95": 5580390116.0,
+          "min": 5546152208.0,
+          "max": 5580390116.0
+        },
+        "visual_tokens": {
+          "n": 30,
+          "median": 752.0,
+          "p95": 752.0,
+          "min": 752.0,
+          "max": 752.0
+        },
+        "image_patch_tokens": {
+          "n": 30,
+          "median": 725.0,
+          "p95": 725.0,
+          "min": 725.0,
+          "max": 725.0
+        },
+        "prompt_tokens": {
+          "n": 30,
+          "median": 766.0,
+          "p95": 766.0,
+          "min": 766.0,
+          "max": 766.0
+        },
+        "generation_tokens": {
+          "n": 30,
+          "median": 16.0,
+          "p95": 16.0,
+          "min": 16.0,
+          "max": 16.0
+        }
+      },
+      "paired_rate_deltas": {
+        "target": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "distractor": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "background": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "outside_image": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing_point": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_error": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "paired_metric_deltas": {
+        "distance_px": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "latency_ms": {
+          "n_pairs": 30,
+          "estimate": -20.165583504422102,
+          "ci95": [
+            -51.19987500438583,
+            5.950062000920298
+          ]
+        },
+        "ttft_ms": {
+          "n_pairs": 30,
+          "estimate": -9.024999999382999,
+          "ci95": [
+            -23.08835450457991,
+            0.021541996829910204
+          ]
+        },
+        "mlx_peak_bytes": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "visual_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "image_patch_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "generation_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "8": {
+      "attempted": 30,
+      "outcomes": {
+        "target": 30
+      },
+      "rates": {
+        "target": 1.0,
+        "distractor": 0.0,
+        "background": 0.0,
+        "outside_image": 0.0,
+        "missing_point": 0.0,
+        "runtime_error": 0.0
+      },
+      "metrics": {
+        "distance_px": {
+          "n": 30,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "latency_ms": {
+          "n": 30,
+          "median": 2541.3932085029955,
+          "p95": 2619.843352751559,
+          "min": 2493.9095829977305,
+          "max": 2770.3350840019993
+        },
+        "ttft_ms": {
+          "n": 30,
+          "median": 1977.3668544949032,
+          "p95": 2022.298604498792,
+          "min": 1950.7146250034566,
+          "max": 2090.5014169984497
+        },
+        "mlx_peak_bytes": {
+          "n": 30,
+          "median": 5580390116.0,
+          "p95": 5580390117.0,
+          "min": 5546152208.0,
+          "max": 5580390117.0
+        },
+        "visual_tokens": {
+          "n": 30,
+          "median": 752.0,
+          "p95": 752.0,
+          "min": 752.0,
+          "max": 752.0
+        },
+        "image_patch_tokens": {
+          "n": 30,
+          "median": 725.0,
+          "p95": 725.0,
+          "min": 725.0,
+          "max": 725.0
+        },
+        "prompt_tokens": {
+          "n": 30,
+          "median": 766.0,
+          "p95": 766.0,
+          "min": 766.0,
+          "max": 766.0
+        },
+        "generation_tokens": {
+          "n": 30,
+          "median": 16.0,
+          "p95": 16.0,
+          "min": 16.0,
+          "max": 16.0
+        }
+      },
+      "paired_rate_deltas": {
+        "target": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "distractor": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "background": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "outside_image": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing_point": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_error": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "paired_metric_deltas": {
+        "distance_px": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "latency_ms": {
+          "n_pairs": 30,
+          "estimate": -3.0831875010335352,
+          "ci95": [
+            -23.780874496878823,
+            15.176645501924213
+          ]
+        },
+        "ttft_ms": {
+          "n_pairs": 30,
+          "estimate": -12.086333506886149,
+          "ci95": [
+            -23.348415994405514,
+            9.387854002852691
+          ]
+        },
+        "mlx_peak_bytes": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "visual_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "image_patch_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "generation_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "16": {
+      "attempted": 30,
+      "outcomes": {
+        "target": 30
+      },
+      "rates": {
+        "target": 1.0,
+        "distractor": 0.0,
+        "background": 0.0,
+        "outside_image": 0.0,
+        "missing_point": 0.0,
+        "runtime_error": 0.0
+      },
+      "metrics": {
+        "distance_px": {
+          "n": 30,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "latency_ms": {
+          "n": 30,
+          "median": 2547.6601039990783,
+          "p95": 2658.5717003017635,
+          "min": 2486.77045799559,
+          "max": 2669.736167001247
+        },
+        "ttft_ms": {
+          "n": 30,
+          "median": 1979.69577099866,
+          "p95": 2058.546610447229,
+          "min": 1949.6849159986596,
+          "max": 2104.1846250009257
+        },
+        "mlx_peak_bytes": {
+          "n": 30,
+          "median": 5580390116.0,
+          "p95": 5580390116.0,
+          "min": 5578953472.0,
+          "max": 5580390117.0
+        },
+        "visual_tokens": {
+          "n": 30,
+          "median": 752.0,
+          "p95": 752.0,
+          "min": 752.0,
+          "max": 752.0
+        },
+        "image_patch_tokens": {
+          "n": 30,
+          "median": 725.0,
+          "p95": 725.0,
+          "min": 725.0,
+          "max": 725.0
+        },
+        "prompt_tokens": {
+          "n": 30,
+          "median": 766.0,
+          "p95": 766.0,
+          "min": 766.0,
+          "max": 766.0
+        },
+        "generation_tokens": {
+          "n": 30,
+          "median": 16.0,
+          "p95": 16.0,
+          "min": 16.0,
+          "max": 16.0
+        }
+      },
+      "paired_rate_deltas": {
+        "target": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "distractor": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "background": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "outside_image": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing_point": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_error": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "paired_metric_deltas": {
+        "distance_px": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "latency_ms": {
+          "n_pairs": 30,
+          "estimate": -0.8493329987686593,
+          "ci95": [
+            -42.637583501345944,
+            20.52295900284662
+          ]
+        },
+        "ttft_ms": {
+          "n_pairs": 30,
+          "estimate": 4.178500501438975,
+          "ci95": [
+            -35.93668750181678,
+            17.045375501766102
+          ]
+        },
+        "mlx_peak_bytes": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "visual_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "image_patch_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "generation_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "32": {
+      "attempted": 30,
+      "outcomes": {
+        "target": 30
+      },
+      "rates": {
+        "target": 1.0,
+        "distractor": 0.0,
+        "background": 0.0,
+        "outside_image": 0.0,
+        "missing_point": 0.0,
+        "runtime_error": 0.0
+      },
+      "metrics": {
+        "distance_px": {
+          "n": 30,
+          "median": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "latency_ms": {
+          "n": 30,
+          "median": 2537.09506299856,
+          "p95": 2659.525012501399,
+          "min": 2478.634500002954,
+          "max": 2689.76945799659
+        },
+        "ttft_ms": {
+          "n": 30,
+          "median": 1981.5456044998427,
+          "p95": 2061.1908956532716,
+          "min": 1948.5005829992588,
+          "max": 2086.4065830028267
+        },
+        "mlx_peak_bytes": {
+          "n": 30,
+          "median": 5580390116.0,
+          "p95": 5580390116.55,
+          "min": 5546152208.0,
+          "max": 5580390117.0
+        },
+        "visual_tokens": {
+          "n": 30,
+          "median": 752.0,
+          "p95": 752.0,
+          "min": 752.0,
+          "max": 752.0
+        },
+        "image_patch_tokens": {
+          "n": 30,
+          "median": 725.0,
+          "p95": 725.0,
+          "min": 725.0,
+          "max": 725.0
+        },
+        "prompt_tokens": {
+          "n": 30,
+          "median": 766.0,
+          "p95": 766.0,
+          "min": 766.0,
+          "max": 766.0
+        },
+        "generation_tokens": {
+          "n": 30,
+          "median": 16.0,
+          "p95": 16.0,
+          "min": 16.0,
+          "max": 16.0
+        }
+      },
+      "paired_rate_deltas": {
+        "target": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "distractor": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "background": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "outside_image": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "missing_point": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_error": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "paired_metric_deltas": {
+        "distance_px": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "latency_ms": {
+          "n_pairs": 30,
+          "estimate": -8.066437501838664,
+          "ci95": [
+            -23.802270505257184,
+            22.57093700245605
+          ]
+        },
+        "ttft_ms": {
+          "n_pairs": 30,
+          "estimate": -6.787062498915475,
+          "ci95": [
+            -17.851562002761057,
+            14.242438002838753
+          ]
+        },
+        "mlx_peak_bytes": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "visual_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "image_patch_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "prompt_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "generation_tokens": {
+          "n_pairs": 30,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}
