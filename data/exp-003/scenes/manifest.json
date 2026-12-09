@@ -1,0 +1,1622 @@
+[
+  {
+    "family": 0,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-00-objects-01.png",
+    "mask": "data/exp-003/scenes/family-00-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-00-objects-01.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 0,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-00-objects-02.png",
+    "mask": "data/exp-003/scenes/family-00-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-00-objects-02.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 0,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-00-objects-04.png",
+    "mask": "data/exp-003/scenes/family-00-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-00-objects-04.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 0,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-00-objects-08.png",
+    "mask": "data/exp-003/scenes/family-00-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-00-objects-08.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 0,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-00-objects-16.png",
+    "mask": "data/exp-003/scenes/family-00-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-00-objects-16.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 0,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-00-objects-32.png",
+    "mask": "data/exp-003/scenes/family-00-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-00-objects-32.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 1,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-01-objects-01.png",
+    "mask": "data/exp-003/scenes/family-01-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-01-objects-01.xml",
+    "target_mask_pixels": 2120,
+    "scene_seed": 3703
+  },
+  {
+    "family": 1,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-01-objects-02.png",
+    "mask": "data/exp-003/scenes/family-01-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-01-objects-02.xml",
+    "target_mask_pixels": 2120,
+    "scene_seed": 3703
+  },
+  {
+    "family": 1,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-01-objects-04.png",
+    "mask": "data/exp-003/scenes/family-01-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-01-objects-04.xml",
+    "target_mask_pixels": 2120,
+    "scene_seed": 3703
+  },
+  {
+    "family": 1,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-01-objects-08.png",
+    "mask": "data/exp-003/scenes/family-01-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-01-objects-08.xml",
+    "target_mask_pixels": 2120,
+    "scene_seed": 3703
+  },
+  {
+    "family": 1,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-01-objects-16.png",
+    "mask": "data/exp-003/scenes/family-01-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-01-objects-16.xml",
+    "target_mask_pixels": 2120,
+    "scene_seed": 3703
+  },
+  {
+    "family": 1,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-01-objects-32.png",
+    "mask": "data/exp-003/scenes/family-01-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-01-objects-32.xml",
+    "target_mask_pixels": 2120,
+    "scene_seed": 3703
+  },
+  {
+    "family": 2,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-02-objects-01.png",
+    "mask": "data/exp-003/scenes/family-02-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-02-objects-01.xml",
+    "target_mask_pixels": 2382,
+    "scene_seed": 3703
+  },
+  {
+    "family": 2,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-02-objects-02.png",
+    "mask": "data/exp-003/scenes/family-02-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-02-objects-02.xml",
+    "target_mask_pixels": 2382,
+    "scene_seed": 3703
+  },
+  {
+    "family": 2,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-02-objects-04.png",
+    "mask": "data/exp-003/scenes/family-02-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-02-objects-04.xml",
+    "target_mask_pixels": 2382,
+    "scene_seed": 3703
+  },
+  {
+    "family": 2,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-02-objects-08.png",
+    "mask": "data/exp-003/scenes/family-02-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-02-objects-08.xml",
+    "target_mask_pixels": 2382,
+    "scene_seed": 3703
+  },
+  {
+    "family": 2,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-02-objects-16.png",
+    "mask": "data/exp-003/scenes/family-02-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-02-objects-16.xml",
+    "target_mask_pixels": 2382,
+    "scene_seed": 3703
+  },
+  {
+    "family": 2,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-02-objects-32.png",
+    "mask": "data/exp-003/scenes/family-02-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-02-objects-32.xml",
+    "target_mask_pixels": 2382,
+    "scene_seed": 3703
+  },
+  {
+    "family": 3,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-03-objects-01.png",
+    "mask": "data/exp-003/scenes/family-03-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-03-objects-01.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 3,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-03-objects-02.png",
+    "mask": "data/exp-003/scenes/family-03-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-03-objects-02.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 3,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-03-objects-04.png",
+    "mask": "data/exp-003/scenes/family-03-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-03-objects-04.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 3,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-03-objects-08.png",
+    "mask": "data/exp-003/scenes/family-03-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-03-objects-08.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 3,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-03-objects-16.png",
+    "mask": "data/exp-003/scenes/family-03-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-03-objects-16.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 3,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-03-objects-32.png",
+    "mask": "data/exp-003/scenes/family-03-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-03-objects-32.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 4,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-04-objects-01.png",
+    "mask": "data/exp-003/scenes/family-04-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-04-objects-01.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 4,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-04-objects-02.png",
+    "mask": "data/exp-003/scenes/family-04-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-04-objects-02.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 4,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-04-objects-04.png",
+    "mask": "data/exp-003/scenes/family-04-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-04-objects-04.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 4,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-04-objects-08.png",
+    "mask": "data/exp-003/scenes/family-04-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-04-objects-08.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 4,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-04-objects-16.png",
+    "mask": "data/exp-003/scenes/family-04-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-04-objects-16.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 4,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-04-objects-32.png",
+    "mask": "data/exp-003/scenes/family-04-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-04-objects-32.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 5,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-05-objects-01.png",
+    "mask": "data/exp-003/scenes/family-05-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-05-objects-01.xml",
+    "target_mask_pixels": 2260,
+    "scene_seed": 3703
+  },
+  {
+    "family": 5,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-05-objects-02.png",
+    "mask": "data/exp-003/scenes/family-05-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-05-objects-02.xml",
+    "target_mask_pixels": 2260,
+    "scene_seed": 3703
+  },
+  {
+    "family": 5,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-05-objects-04.png",
+    "mask": "data/exp-003/scenes/family-05-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-05-objects-04.xml",
+    "target_mask_pixels": 2260,
+    "scene_seed": 3703
+  },
+  {
+    "family": 5,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-05-objects-08.png",
+    "mask": "data/exp-003/scenes/family-05-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-05-objects-08.xml",
+    "target_mask_pixels": 2260,
+    "scene_seed": 3703
+  },
+  {
+    "family": 5,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-05-objects-16.png",
+    "mask": "data/exp-003/scenes/family-05-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-05-objects-16.xml",
+    "target_mask_pixels": 2260,
+    "scene_seed": 3703
+  },
+  {
+    "family": 5,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-05-objects-32.png",
+    "mask": "data/exp-003/scenes/family-05-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-05-objects-32.xml",
+    "target_mask_pixels": 2260,
+    "scene_seed": 3703
+  },
+  {
+    "family": 6,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-06-objects-01.png",
+    "mask": "data/exp-003/scenes/family-06-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-06-objects-01.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 6,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-06-objects-02.png",
+    "mask": "data/exp-003/scenes/family-06-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-06-objects-02.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 6,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-06-objects-04.png",
+    "mask": "data/exp-003/scenes/family-06-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-06-objects-04.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 6,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-06-objects-08.png",
+    "mask": "data/exp-003/scenes/family-06-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-06-objects-08.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 6,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-06-objects-16.png",
+    "mask": "data/exp-003/scenes/family-06-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-06-objects-16.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 6,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-06-objects-32.png",
+    "mask": "data/exp-003/scenes/family-06-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-06-objects-32.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 7,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-07-objects-01.png",
+    "mask": "data/exp-003/scenes/family-07-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-07-objects-01.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 7,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-07-objects-02.png",
+    "mask": "data/exp-003/scenes/family-07-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-07-objects-02.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 7,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-07-objects-04.png",
+    "mask": "data/exp-003/scenes/family-07-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-07-objects-04.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 7,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-07-objects-08.png",
+    "mask": "data/exp-003/scenes/family-07-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-07-objects-08.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 7,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-07-objects-16.png",
+    "mask": "data/exp-003/scenes/family-07-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-07-objects-16.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 7,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-07-objects-32.png",
+    "mask": "data/exp-003/scenes/family-07-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-07-objects-32.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 8,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-08-objects-01.png",
+    "mask": "data/exp-003/scenes/family-08-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-08-objects-01.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 8,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-08-objects-02.png",
+    "mask": "data/exp-003/scenes/family-08-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-08-objects-02.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 8,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-08-objects-04.png",
+    "mask": "data/exp-003/scenes/family-08-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-08-objects-04.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 8,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-08-objects-08.png",
+    "mask": "data/exp-003/scenes/family-08-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-08-objects-08.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 8,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-08-objects-16.png",
+    "mask": "data/exp-003/scenes/family-08-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-08-objects-16.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 8,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-08-objects-32.png",
+    "mask": "data/exp-003/scenes/family-08-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-08-objects-32.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 9,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-09-objects-01.png",
+    "mask": "data/exp-003/scenes/family-09-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-09-objects-01.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 9,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-09-objects-02.png",
+    "mask": "data/exp-003/scenes/family-09-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-09-objects-02.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 9,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-09-objects-04.png",
+    "mask": "data/exp-003/scenes/family-09-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-09-objects-04.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 9,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-09-objects-08.png",
+    "mask": "data/exp-003/scenes/family-09-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-09-objects-08.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 9,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-09-objects-16.png",
+    "mask": "data/exp-003/scenes/family-09-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-09-objects-16.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 9,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-09-objects-32.png",
+    "mask": "data/exp-003/scenes/family-09-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-09-objects-32.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 10,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-10-objects-01.png",
+    "mask": "data/exp-003/scenes/family-10-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-10-objects-01.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 10,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-10-objects-02.png",
+    "mask": "data/exp-003/scenes/family-10-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-10-objects-02.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 10,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-10-objects-04.png",
+    "mask": "data/exp-003/scenes/family-10-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-10-objects-04.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 10,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-10-objects-08.png",
+    "mask": "data/exp-003/scenes/family-10-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-10-objects-08.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 10,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-10-objects-16.png",
+    "mask": "data/exp-003/scenes/family-10-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-10-objects-16.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 10,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-10-objects-32.png",
+    "mask": "data/exp-003/scenes/family-10-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-10-objects-32.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 11,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-11-objects-01.png",
+    "mask": "data/exp-003/scenes/family-11-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-11-objects-01.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 11,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-11-objects-02.png",
+    "mask": "data/exp-003/scenes/family-11-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-11-objects-02.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 11,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-11-objects-04.png",
+    "mask": "data/exp-003/scenes/family-11-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-11-objects-04.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 11,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-11-objects-08.png",
+    "mask": "data/exp-003/scenes/family-11-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-11-objects-08.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 11,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-11-objects-16.png",
+    "mask": "data/exp-003/scenes/family-11-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-11-objects-16.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 11,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-11-objects-32.png",
+    "mask": "data/exp-003/scenes/family-11-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-11-objects-32.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 12,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-12-objects-01.png",
+    "mask": "data/exp-003/scenes/family-12-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-12-objects-01.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 12,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-12-objects-02.png",
+    "mask": "data/exp-003/scenes/family-12-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-12-objects-02.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 12,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-12-objects-04.png",
+    "mask": "data/exp-003/scenes/family-12-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-12-objects-04.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 12,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-12-objects-08.png",
+    "mask": "data/exp-003/scenes/family-12-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-12-objects-08.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 12,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-12-objects-16.png",
+    "mask": "data/exp-003/scenes/family-12-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-12-objects-16.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 12,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-12-objects-32.png",
+    "mask": "data/exp-003/scenes/family-12-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-12-objects-32.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 13,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-13-objects-01.png",
+    "mask": "data/exp-003/scenes/family-13-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-13-objects-01.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 13,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-13-objects-02.png",
+    "mask": "data/exp-003/scenes/family-13-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-13-objects-02.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 13,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-13-objects-04.png",
+    "mask": "data/exp-003/scenes/family-13-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-13-objects-04.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 13,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-13-objects-08.png",
+    "mask": "data/exp-003/scenes/family-13-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-13-objects-08.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 13,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-13-objects-16.png",
+    "mask": "data/exp-003/scenes/family-13-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-13-objects-16.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 13,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-13-objects-32.png",
+    "mask": "data/exp-003/scenes/family-13-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-13-objects-32.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 14,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-14-objects-01.png",
+    "mask": "data/exp-003/scenes/family-14-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-14-objects-01.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 14,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-14-objects-02.png",
+    "mask": "data/exp-003/scenes/family-14-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-14-objects-02.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 14,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-14-objects-04.png",
+    "mask": "data/exp-003/scenes/family-14-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-14-objects-04.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 14,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-14-objects-08.png",
+    "mask": "data/exp-003/scenes/family-14-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-14-objects-08.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 14,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-14-objects-16.png",
+    "mask": "data/exp-003/scenes/family-14-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-14-objects-16.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 14,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-14-objects-32.png",
+    "mask": "data/exp-003/scenes/family-14-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-14-objects-32.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 15,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-15-objects-01.png",
+    "mask": "data/exp-003/scenes/family-15-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-15-objects-01.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 15,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-15-objects-02.png",
+    "mask": "data/exp-003/scenes/family-15-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-15-objects-02.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 15,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-15-objects-04.png",
+    "mask": "data/exp-003/scenes/family-15-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-15-objects-04.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 15,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-15-objects-08.png",
+    "mask": "data/exp-003/scenes/family-15-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-15-objects-08.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 15,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-15-objects-16.png",
+    "mask": "data/exp-003/scenes/family-15-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-15-objects-16.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 15,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-15-objects-32.png",
+    "mask": "data/exp-003/scenes/family-15-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-15-objects-32.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 16,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-16-objects-01.png",
+    "mask": "data/exp-003/scenes/family-16-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-16-objects-01.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 16,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-16-objects-02.png",
+    "mask": "data/exp-003/scenes/family-16-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-16-objects-02.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 16,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-16-objects-04.png",
+    "mask": "data/exp-003/scenes/family-16-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-16-objects-04.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 16,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-16-objects-08.png",
+    "mask": "data/exp-003/scenes/family-16-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-16-objects-08.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 16,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-16-objects-16.png",
+    "mask": "data/exp-003/scenes/family-16-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-16-objects-16.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 16,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-16-objects-32.png",
+    "mask": "data/exp-003/scenes/family-16-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-16-objects-32.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 17,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-17-objects-01.png",
+    "mask": "data/exp-003/scenes/family-17-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-17-objects-01.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 17,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-17-objects-02.png",
+    "mask": "data/exp-003/scenes/family-17-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-17-objects-02.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 17,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-17-objects-04.png",
+    "mask": "data/exp-003/scenes/family-17-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-17-objects-04.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 17,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-17-objects-08.png",
+    "mask": "data/exp-003/scenes/family-17-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-17-objects-08.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 17,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-17-objects-16.png",
+    "mask": "data/exp-003/scenes/family-17-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-17-objects-16.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 17,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-17-objects-32.png",
+    "mask": "data/exp-003/scenes/family-17-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-17-objects-32.xml",
+    "target_mask_pixels": 2475,
+    "scene_seed": 3703
+  },
+  {
+    "family": 18,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-18-objects-01.png",
+    "mask": "data/exp-003/scenes/family-18-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-18-objects-01.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 18,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-18-objects-02.png",
+    "mask": "data/exp-003/scenes/family-18-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-18-objects-02.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 18,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-18-objects-04.png",
+    "mask": "data/exp-003/scenes/family-18-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-18-objects-04.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 18,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-18-objects-08.png",
+    "mask": "data/exp-003/scenes/family-18-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-18-objects-08.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 18,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-18-objects-16.png",
+    "mask": "data/exp-003/scenes/family-18-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-18-objects-16.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 18,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-18-objects-32.png",
+    "mask": "data/exp-003/scenes/family-18-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-18-objects-32.xml",
+    "target_mask_pixels": 2199,
+    "scene_seed": 3703
+  },
+  {
+    "family": 19,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-19-objects-01.png",
+    "mask": "data/exp-003/scenes/family-19-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-19-objects-01.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 19,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-19-objects-02.png",
+    "mask": "data/exp-003/scenes/family-19-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-19-objects-02.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 19,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-19-objects-04.png",
+    "mask": "data/exp-003/scenes/family-19-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-19-objects-04.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 19,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-19-objects-08.png",
+    "mask": "data/exp-003/scenes/family-19-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-19-objects-08.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 19,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-19-objects-16.png",
+    "mask": "data/exp-003/scenes/family-19-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-19-objects-16.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 19,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-19-objects-32.png",
+    "mask": "data/exp-003/scenes/family-19-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-19-objects-32.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 20,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-20-objects-01.png",
+    "mask": "data/exp-003/scenes/family-20-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-20-objects-01.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 20,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-20-objects-02.png",
+    "mask": "data/exp-003/scenes/family-20-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-20-objects-02.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 20,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-20-objects-04.png",
+    "mask": "data/exp-003/scenes/family-20-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-20-objects-04.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 20,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-20-objects-08.png",
+    "mask": "data/exp-003/scenes/family-20-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-20-objects-08.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 20,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-20-objects-16.png",
+    "mask": "data/exp-003/scenes/family-20-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-20-objects-16.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 20,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-20-objects-32.png",
+    "mask": "data/exp-003/scenes/family-20-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-20-objects-32.xml",
+    "target_mask_pixels": 2481,
+    "scene_seed": 3703
+  },
+  {
+    "family": 21,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-21-objects-01.png",
+    "mask": "data/exp-003/scenes/family-21-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-21-objects-01.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 21,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-21-objects-02.png",
+    "mask": "data/exp-003/scenes/family-21-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-21-objects-02.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 21,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-21-objects-04.png",
+    "mask": "data/exp-003/scenes/family-21-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-21-objects-04.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 21,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-21-objects-08.png",
+    "mask": "data/exp-003/scenes/family-21-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-21-objects-08.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 21,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-21-objects-16.png",
+    "mask": "data/exp-003/scenes/family-21-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-21-objects-16.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 21,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-21-objects-32.png",
+    "mask": "data/exp-003/scenes/family-21-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-21-objects-32.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3703
+  },
+  {
+    "family": 22,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-22-objects-01.png",
+    "mask": "data/exp-003/scenes/family-22-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-22-objects-01.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 22,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-22-objects-02.png",
+    "mask": "data/exp-003/scenes/family-22-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-22-objects-02.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 22,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-22-objects-04.png",
+    "mask": "data/exp-003/scenes/family-22-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-22-objects-04.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 22,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-22-objects-08.png",
+    "mask": "data/exp-003/scenes/family-22-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-22-objects-08.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 22,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-22-objects-16.png",
+    "mask": "data/exp-003/scenes/family-22-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-22-objects-16.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 22,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-22-objects-32.png",
+    "mask": "data/exp-003/scenes/family-22-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-22-objects-32.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 23,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-23-objects-01.png",
+    "mask": "data/exp-003/scenes/family-23-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-23-objects-01.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 23,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-23-objects-02.png",
+    "mask": "data/exp-003/scenes/family-23-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-23-objects-02.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 23,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-23-objects-04.png",
+    "mask": "data/exp-003/scenes/family-23-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-23-objects-04.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 23,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-23-objects-08.png",
+    "mask": "data/exp-003/scenes/family-23-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-23-objects-08.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 23,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-23-objects-16.png",
+    "mask": "data/exp-003/scenes/family-23-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-23-objects-16.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 23,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-23-objects-32.png",
+    "mask": "data/exp-003/scenes/family-23-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-23-objects-32.xml",
+    "target_mask_pixels": 2429,
+    "scene_seed": 3703
+  },
+  {
+    "family": 24,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-24-objects-01.png",
+    "mask": "data/exp-003/scenes/family-24-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-24-objects-01.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 24,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-24-objects-02.png",
+    "mask": "data/exp-003/scenes/family-24-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-24-objects-02.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 24,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-24-objects-04.png",
+    "mask": "data/exp-003/scenes/family-24-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-24-objects-04.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 24,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-24-objects-08.png",
+    "mask": "data/exp-003/scenes/family-24-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-24-objects-08.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 24,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-24-objects-16.png",
+    "mask": "data/exp-003/scenes/family-24-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-24-objects-16.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 24,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-24-objects-32.png",
+    "mask": "data/exp-003/scenes/family-24-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-24-objects-32.xml",
+    "target_mask_pixels": 2538,
+    "scene_seed": 3703
+  },
+  {
+    "family": 25,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-25-objects-01.png",
+    "mask": "data/exp-003/scenes/family-25-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-25-objects-01.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 25,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-25-objects-02.png",
+    "mask": "data/exp-003/scenes/family-25-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-25-objects-02.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 25,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-25-objects-04.png",
+    "mask": "data/exp-003/scenes/family-25-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-25-objects-04.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 25,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-25-objects-08.png",
+    "mask": "data/exp-003/scenes/family-25-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-25-objects-08.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 25,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-25-objects-16.png",
+    "mask": "data/exp-003/scenes/family-25-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-25-objects-16.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 25,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-25-objects-32.png",
+    "mask": "data/exp-003/scenes/family-25-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-25-objects-32.xml",
+    "target_mask_pixels": 2073,
+    "scene_seed": 3703
+  },
+  {
+    "family": 26,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-26-objects-01.png",
+    "mask": "data/exp-003/scenes/family-26-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-26-objects-01.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 26,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-26-objects-02.png",
+    "mask": "data/exp-003/scenes/family-26-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-26-objects-02.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 26,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-26-objects-04.png",
+    "mask": "data/exp-003/scenes/family-26-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-26-objects-04.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 26,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-26-objects-08.png",
+    "mask": "data/exp-003/scenes/family-26-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-26-objects-08.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 26,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-26-objects-16.png",
+    "mask": "data/exp-003/scenes/family-26-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-26-objects-16.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 26,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-26-objects-32.png",
+    "mask": "data/exp-003/scenes/family-26-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-26-objects-32.xml",
+    "target_mask_pixels": 2664,
+    "scene_seed": 3703
+  },
+  {
+    "family": 27,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-27-objects-01.png",
+    "mask": "data/exp-003/scenes/family-27-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-27-objects-01.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 27,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-27-objects-02.png",
+    "mask": "data/exp-003/scenes/family-27-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-27-objects-02.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 27,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-27-objects-04.png",
+    "mask": "data/exp-003/scenes/family-27-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-27-objects-04.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 27,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-27-objects-08.png",
+    "mask": "data/exp-003/scenes/family-27-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-27-objects-08.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 27,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-27-objects-16.png",
+    "mask": "data/exp-003/scenes/family-27-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-27-objects-16.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 27,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-27-objects-32.png",
+    "mask": "data/exp-003/scenes/family-27-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-27-objects-32.xml",
+    "target_mask_pixels": 2184,
+    "scene_seed": 3703
+  },
+  {
+    "family": 28,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-28-objects-01.png",
+    "mask": "data/exp-003/scenes/family-28-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-28-objects-01.xml",
+    "target_mask_pixels": 2227,
+    "scene_seed": 3703
+  },
+  {
+    "family": 28,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-28-objects-02.png",
+    "mask": "data/exp-003/scenes/family-28-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-28-objects-02.xml",
+    "target_mask_pixels": 2227,
+    "scene_seed": 3703
+  },
+  {
+    "family": 28,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-28-objects-04.png",
+    "mask": "data/exp-003/scenes/family-28-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-28-objects-04.xml",
+    "target_mask_pixels": 2227,
+    "scene_seed": 3703
+  },
+  {
+    "family": 28,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-28-objects-08.png",
+    "mask": "data/exp-003/scenes/family-28-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-28-objects-08.xml",
+    "target_mask_pixels": 2227,
+    "scene_seed": 3703
+  },
+  {
+    "family": 28,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-28-objects-16.png",
+    "mask": "data/exp-003/scenes/family-28-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-28-objects-16.xml",
+    "target_mask_pixels": 2227,
+    "scene_seed": 3703
+  },
+  {
+    "family": 28,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-28-objects-32.png",
+    "mask": "data/exp-003/scenes/family-28-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-28-objects-32.xml",
+    "target_mask_pixels": 2227,
+    "scene_seed": 3703
+  },
+  {
+    "family": 29,
+    "objects": 1,
+    "image": "data/exp-003/scenes/family-29-objects-01.png",
+    "mask": "data/exp-003/scenes/family-29-objects-01.mask.png",
+    "xml": "data/exp-003/scenes/family-29-objects-01.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 29,
+    "objects": 2,
+    "image": "data/exp-003/scenes/family-29-objects-02.png",
+    "mask": "data/exp-003/scenes/family-29-objects-02.mask.png",
+    "xml": "data/exp-003/scenes/family-29-objects-02.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 29,
+    "objects": 4,
+    "image": "data/exp-003/scenes/family-29-objects-04.png",
+    "mask": "data/exp-003/scenes/family-29-objects-04.mask.png",
+    "xml": "data/exp-003/scenes/family-29-objects-04.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 29,
+    "objects": 8,
+    "image": "data/exp-003/scenes/family-29-objects-08.png",
+    "mask": "data/exp-003/scenes/family-29-objects-08.mask.png",
+    "xml": "data/exp-003/scenes/family-29-objects-08.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 29,
+    "objects": 16,
+    "image": "data/exp-003/scenes/family-29-objects-16.png",
+    "mask": "data/exp-003/scenes/family-29-objects-16.mask.png",
+    "xml": "data/exp-003/scenes/family-29-objects-16.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  },
+  {
+    "family": 29,
+    "objects": 32,
+    "image": "data/exp-003/scenes/family-29-objects-32.png",
+    "mask": "data/exp-003/scenes/family-29-objects-32.mask.png",
+    "xml": "data/exp-003/scenes/family-29-objects-32.xml",
+    "target_mask_pixels": 2292,
+    "scene_seed": 3703
+  }
+]

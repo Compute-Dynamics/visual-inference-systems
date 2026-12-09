@@ -1,0 +1,11 @@
+<mujoco model="exp003">
+  <visual><global offwidth="512" offheight="512"/>
+    <headlight diffuse=".5 .5 .5" ambient=".56 .56 .56" specular="0 0 0"/>
+  </visual>
+  <worldbody>
+    <camera name="fixed" pos="0 -2.72 7.52" xyaxes="1 0 0 0 .94 .34" fovy="34"/>
+    <light directional="true" dir="-.2 .3 -1" diffuse=".62 .62 .62" castshadow="false"/>
+    <geom name="floor" type="plane" size="5 5 .1" rgba=".66 .69 .73 1"/>
+    <geom name="cube_0" type="box" pos="1.7249999999999999 1.7249999999999999 .19" size=".19 .19 .19" rgba="0.93 0.055 0.045 1"/><geom name="cube_1" type="box" pos="1.7249999999999999 0.345 .19" size=".19 .19 .19" rgba="0.10 0.41 0.95 1"/><geom name="cube_2" type="box" pos="1.035 -1.7249999999999999 .19" size=".19 .19 .19" rgba="0.12 0.66 0.27 1"/><geom name="cube_3" type="box" pos="-1.7249999999999999 1.7249999999999999 .19" size=".19 .19 .19" rgba="0.92 0.76 0.13 1"/><geom name="cube_4" type="box" pos="1.035 0.345 .19" size=".19 .19 .19" rgba="0.57 0.26 0.82 1"/><geom name="cube_5" type="box" pos="0.345 1.7249999999999999 .19" size=".19 .19 .19" rgba="0.08 0.70 0.74 1"/><geom name="cube_6" type="box" pos="-1.035 -0.345 .19" size=".19 .19 .19" rgba="0.10 0.41 0.95 1"/><geom name="cube_7" type="box" pos="1.035 -1.035 .19" size=".19 .19 .19" rgba="0.12 0.66 0.27 1"/><geom name="cube_8" type="box" pos="1.035 1.7249999999999999 .19" size=".19 .19 .19" rgba="0.92 0.76 0.13 1"/><geom name="cube_9" type="box" pos="1.7249999999999999 -1.035 .19" size=".19 .19 .19" rgba="0.57 0.26 0.82 1"/><geom name="cube_10" type="box" pos="-0.345 1.035 .19" size=".19 .19 .19" rgba="0.08 0.70 0.74 1"/><geom name="cube_11" type="box" pos="-1.7249999999999999 -1.7249999999999999 .19" size=".19 .19 .19" rgba="0.10 0.41 0.95 1"/><geom name="cube_12" type="box" pos="-0.345 -1.7249999999999999 .19" size=".19 .19 .19" rgba="0.12 0.66 0.27 1"/><geom name="cube_13" type="box" pos="-1.035 0.345 .19" size=".19 .19 .19" rgba="0.92 0.76 0.13 1"/><geom name="cube_14" type="box" pos="-1.035 1.7249999999999999 .19" size=".19 .19 .19" rgba="0.57 0.26 0.82 1"/><geom name="cube_15" type="box" pos="0.345 -1.035 .19" size=".19 .19 .19" rgba="0.08 0.70 0.74 1"/>
+  </worldbody>
+</mujoco>

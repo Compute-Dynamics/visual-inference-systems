@@ -1,0 +1,34 @@
+{
+  "question": "How does added visual clutter affect localization and inference cost for this Molmo3 checkpoint?",
+  "scene_levels": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "families": 30,
+  "scene_seed": 3703,
+  "pilot_scene_seed": 3704,
+  "order_seed": 1703,
+  "bootstrap_seed": 9703,
+  "bootstrap_resamples": 10000,
+  "prompt": "Locate the red cube.",
+  "image_size_px": [
+    512,
+    512
+  ],
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "hypotheses": [
+    "Clutter may lower mask hit rate, increase distractor hits, or increase distance to the target mask.",
+    "At fixed actual visual and generated token counts, clutter may leave inference cost broadly similar."
+  ],
+  "analysis": "Compare each level with its within-family one-object control. Use percentile 95% bootstrap intervals over families. Intervals spanning zero leave direction inconclusive. Practical equivalence requires user-specified thresholds.",
+  "stopping_rule": "One measured generation per scene, no replacement of failures. Proceed only after the pilot validates both projected target masks and actual model instrumentation.",
+  "warmup": 1,
+  "warmup_reason": "Reuse the EXP-002 warm-up count. The first pilot call was slower, but the two pilot calls also differ in scene complexity.",
+  "layout": "6 x 6 lattice, 0.69 spacing, fixed perspective camera, 0.38 cube side and light without shadows.",
+  "ttft": "Host time from entering mlx_vlm.generate to the first token yielded by stream_generate. Observer reads the prepared input IDs after generation."
+}

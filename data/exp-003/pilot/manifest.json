@@ -1,0 +1,20 @@
+[
+  {
+    "family": 0,
+    "objects": 1,
+    "image": "data/exp-003/pilot/family-00-objects-01.png",
+    "mask": "data/exp-003/pilot/family-00-objects-01.mask.png",
+    "xml": "data/exp-003/pilot/family-00-objects-01.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3704
+  },
+  {
+    "family": 0,
+    "objects": 32,
+    "image": "data/exp-003/pilot/family-00-objects-32.png",
+    "mask": "data/exp-003/pilot/family-00-objects-32.mask.png",
+    "xml": "data/exp-003/pilot/family-00-objects-32.xml",
+    "target_mask_pixels": 2300,
+    "scene_seed": 3704
+  }
+]

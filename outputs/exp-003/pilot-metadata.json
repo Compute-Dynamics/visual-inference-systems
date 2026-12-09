@@ -1,0 +1,22 @@
+{
+  "model": "VisualInference/Molmo3-4B-MLX-4bit",
+  "model_revision": "9cb5e06ca7e0e2cf0fadf5d621142ccaffe6fab1",
+  "mlx_vlm_version": "0.8.4",
+  "mlx_version": "0.32.5",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "pid": 67766,
+  "mujoco": "4.1.0",
+  "load_seconds": 3.3791801660045166,
+  "before": {
+    "uptime": "21:54  up 2 days,  3:44, 4 users, load averages: 4.06 4.01 3.48",
+    "swap": "total = 16384.00M  used = 15564.12M  free = 819.88M  (encrypted)",
+    "power": "Now drawing from 'Battery Power'"
+  },
+  "after": {
+    "uptime": "21:54  up 2 days,  3:44, 4 users, load averages: 4.05 4.01 3.48",
+    "swap": "total = 20480.00M  used = 19941.25M  free = 538.75M  (encrypted)",
+    "power": "Now drawing from 'Battery Power'"
+  },
+  "warmup": 0,
+  "planned": 2
+}
