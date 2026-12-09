@@ -1,0 +1,17 @@
+[project]
+name = "spatial-grounding-inference"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mlx-vlm>=0.8.4",
+    "mujoco>=4.1.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+]
+
+[dependency-groups]
+analysis = [
+    "matplotlib>=3.11.2",
+]
