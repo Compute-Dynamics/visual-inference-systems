@@ -1,0 +1,7 @@
+{
+  "pilot_calls": 12,
+  "warmup_per_session": 1,
+  "measured_per_session": 100,
+  "sessions": ["session-1", "session-2", "session-3"],
+  "warmup_rationale": "The pilot first call took 3184.5 ms. All eleven subsequent calls fell between 2560.7 and 2863.2 ms. Exclude exactly one first call per process and retain subsequent spikes."
+}

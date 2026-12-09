@@ -1,0 +1,35 @@
+{
+  "model": "VisualInference/Molmo3-4B-MLX-4bit",
+  "model_revision": "9cb5e06ca7e0e2cf0fadf5d621142ccaffe6fab1",
+  "mlx_vlm_version": "0.8.4",
+  "mlx_version": "0.32.5",
+  "session": "session-3",
+  "pid": 60889,
+  "started_utc": "2026-12-09T19:30:57.899065+00:00",
+  "warmup": 1,
+  "measured": 100,
+  "image": "data/synthetic/scene.png",
+  "image_sha256": "da51771dc24cd38b650f5c4b38e2d3d556275eb5e22b6c634ec1e5a8d95f0701",
+  "image_size_px": [
+    640,
+    480
+  ],
+  "prompt": "Locate the red cube in the image.",
+  "max_tokens": 256,
+  "sampling": "checkpoint defaults",
+  "reference_px": [
+    151.30434782608694,
+    293.4782608695652
+  ],
+  "load_seconds": 2.55984845799685,
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "chip": "Apple M3 Pro",
+  "ram_bytes": 19327352832,
+  "power_source": "Now drawing from 'Battery Power'",
+  "uptime_before": "20:30  up 2 days,  2:20, 4 users, load averages: 3.38 3.89 4.08",
+  "swap_before": "total = 15360.00M  used = 14242.00M  free = 1118.00M  (encrypted)",
+  "latency_scope": "mlx_vlm.generate entry to return, including image preprocessing",
+  "memory_scope": "before and after infer with model resident and no live request cache",
+  "ended_utc": "2026-12-09T19:35:29.757969+00:00",
+  "swap_after": "total = 16384.00M  used = 15827.50M  free = 556.50M  (encrypted)"
+}
