@@ -1,4 +1,4 @@
-# EXP-002 · Runtime Stability
+ Runtime Stability
 
 **Research question.** How do latency, memory, and the predicted point vary when Molmo3 processes the same image and prompt repeatedly?
 
